@@ -59,21 +59,21 @@ For the latest verified project status, use the official website and itch.io pag
 
 ## 6. Official links
 
-- **Official website:** https://hachemigamer2010-lab.github.io/koranova/
+- **Official website:** https://hachemigamer2010-lab.github.io/clubhero/
 - **itch.io project page:** https://abishi.itch.io/become-a-legend
 - **Official trailer:** https://youtu.be/5IScdO3YiSs
 - **YouTube:** https://www.youtube.com/@CLUB HEROGame
 - **Instagram:** https://www.instagram.com/sa_hcm/
 - **Discord community:** https://discord.gg/xQ7xYn6n6
-- **Source repository:** https://github.com/hachemigamer2010-lab/koranova
+- **Source repository:** https://github.com/hachemigamer2010-lab/clubhero
 
 ## 7. Trailer and media
 
 - **Trailer:** https://youtu.be/5IScdO3YiSs
 - **Project page and available gallery material:** https://abishi.itch.io/become-a-legend
-- **Website:** https://hachemigamer2010-lab.github.io/koranova/
-- **Press media folder:** https://github.com/hachemigamer2010-lab/koranova/tree/main/press-kit/media
-- **Media index and usage notes:** https://github.com/hachemigamer2010-lab/koranova/blob/main/press-kit/media/README.md
+- **Website:** https://hachemigamer2010-lab.github.io/clubhero/
+- **Press media folder:** https://github.com/hachemigamer2010-lab/clubhero/tree/main/press-kit/media
+- **Media index and usage notes:** https://github.com/hachemigamer2010-lab/clubhero/blob/main/press-kit/media/README.md
 
 The media folder includes supplied captures covering a top-corner goal, free-kick setup, goalkeeper mode, career hub, rookie offers, and club kits, plus social video/cover assets. Files marked `_clean` are designated as the preferred unedited captures; files marked `_edited` are edited variants and should be identified as such when used. Please inspect each asset before publication and do not present edited promotional images as unmodified gameplay.
 
@@ -118,7 +118,7 @@ Create a footballer and follow their journey in CLUB HERO — Become a Legend, a
 
 **Social post**  
 Meet CLUB HERO — Become a Legend, an independent football player-career game in development by DrakenDzZ. Build one footballer's journey, follow their progress, and chase a place in football history. Follow the project for development updates.  
-https://hachemigamer2010-lab.github.io/koranova/
+https://hachemigamer2010-lab.github.io/clubhero/
 
 ---
 
