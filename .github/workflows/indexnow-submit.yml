@@ -1,0 +1,62 @@
+name: Submit Club Hero URLs to IndexNow
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wait for the GitHub Pages key file
+        shell: bash
+        run: |
+          KEY_URL="https://hachemigamer2010-lab.github.io/clubhero/373b639baa494be097a997550d06b58a.txt"
+          for attempt in {1..24}; do
+            if curl --fail --silent --show-error "$KEY_URL" -o /tmp/indexnow-key.txt; then
+              if [ "$(tr -d '\r\n' </tmp/indexnow-key.txt)" = "373b639baa494be097a997550d06b58a" ]; then
+                echo "IndexNow key file is publicly reachable and matches."
+                exit 0
+              fi
+            fi
+            echo "Key file not ready yet (attempt $attempt/24); waiting 15 seconds."
+            sleep 15
+          done
+          echo "The GitHub Pages key file did not become available."
+          exit 1
+
+      - name: Submit Club Hero URLs to IndexNow
+        shell: bash
+        run: |
+          payload="$(cat <<'JSON'
+          {
+            "host": "hachemigamer2010-lab.github.io",
+            "key": "373b639baa494be097a997550d06b58a",
+            "keyLocation": "https://hachemigamer2010-lab.github.io/clubhero/373b639baa494be097a997550d06b58a.txt",
+            "urlList": [
+              "https://hachemigamer2010-lab.github.io/clubhero/",
+              "https://hachemigamer2010-lab.github.io/clubhero/player-career-mode.html"
+            ]
+          }
+          JSON
+          )"
+          status="$(curl --silent --show-error --output /tmp/indexnow-response.txt --write-out "%{http_code}" \
+            --request POST "https://api.indexnow.org/indexnow" \
+            --header "Content-Type: application/json; charset=utf-8" \
+            --data "$payload")"
+          cat /tmp/indexnow-response.txt || true
+          echo "IndexNow HTTP status: $status"
+          case "$status" in
+            200|202)
+              echo "IndexNow accepted the URL submission."
+              ;;
+            *)
+              echo "IndexNow submission failed with HTTP status $status."
+              exit 1
+              ;;
+          esac
