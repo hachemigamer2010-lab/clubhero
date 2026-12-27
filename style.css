@@ -21,3 +21,9 @@
 .community-popup-dismiss{display:flex;align-items:center;gap:9px;margin-top:24px;color:#89968a;font-size:9px;font-weight:800;letter-spacing:.12em;cursor:pointer}
 .community-popup-dismiss input{width:15px;height:15px;margin:0;accent-color:var(--lime)}
 @media(max-width:480px){.community-popup{padding:30px 23px}.community-popup-actions{display:grid;grid-template-columns:1fr}.community-popup-actions .button,.community-popup-later{width:100%}}
+
+
+/* Community calls to action: Discord first, itch.io directly underneath */
+.community-actions{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.community-itch-link{min-height:44px}
+@media(max-width:760px){.community-actions{align-items:stretch}.community-actions .button{width:100%;max-width:360px}}
