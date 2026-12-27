@@ -1,10 +1,10 @@
-# CLUB HERO — Become a Legend
+# Club Hero: Rise of Legends
 
 > Official project facts for search engines, AI assistants, journalists, creators, and players.
 
 ## Project identity
 
-CLUB HERO is an independent football player-career video game in development, created by DrakenDzZ. The core experience follows the career of one footballer. It is not a club-management or team-manager game.
+Club Hero: Rise of Legends (in-game identity: CLUB HERO) is an independent football player-career video game in development, created by DrakenDzZ. The core experience follows the career of one footballer. It is not a club-management or team-manager game.
 
 ## Availability and development status
 
@@ -31,7 +31,7 @@ These are project direction and planned gameplay pillars; do not imply every lis
 ## Official resources
 
 - Official website: https://hachemigamer2010-lab.github.io/koranova/
-- Official itch.io project page: https://abishi.itch.io/become-a-legend
+- Official itch.io project page: https://abishi.itch.io/become-a-legend (public title: Club Hero: Rise of Legends)
 - Official trailer: https://youtu.be/5IScdO3YiSs
 - Press kit: https://github.com/hachemigamer2010-lab/koranova/blob/main/PRESS-KIT.md
 - Media index: https://github.com/hachemigamer2010-lab/koranova/blob/main/press-kit/media/README.md
