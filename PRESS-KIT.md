@@ -78,7 +78,7 @@ The media folder includes supplied captures covering a top-corner goal, free-kic
 
 Please use the official links above when sharing the project. No public playable build is currently available; the official trailer and clearly labelled media are the recommended material for coverage.
 
-## 8. AI-use transparency
+## 8. Website design and asset policy
 
 The CLUB HERO website redesign uses manually written HTML, CSS, JavaScript and existing project media. No generative image assets are used in the website redesign.
 
@@ -97,17 +97,17 @@ Journalists, creators, and indie-game communities may find these angles useful:
 
 Please distinguish confirmed current features from planned development goals when describing the project.
 
-## 10. Creator / project background
+## 11. Creator / project background
 
 CLUB HERO is an independent project created and led by **DrakenDzZ**. The project is currently in development. The creator shares development updates and official project material through the website, YouTube, Instagram, itch.io, and Discord linked above.
 
-## 11. Coverage and review guidance
+## 12. Coverage and review guidance
 
 CLUB HERO is not currently available for public download or public review. Please do not request or distribute unofficial builds. If a review build, press preview, interview opportunity, or additional media becomes available, it will be announced through an official project channel.
 
 For now, the official trailer, website, itch.io page, and clearly labelled press media folder are the recommended sources for coverage and updates.
 
-## 12. Ready-to-use descriptions
+## 13. Ready-to-use descriptions
 
 **One-line listing**  
 CLUB HERO — Become a Legend is an independent football player-career game in development, focused on the journey and progression of one footballer.
