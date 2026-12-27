@@ -1,10 +1,10 @@
-# KoraNova — Become a Legend
+# CLUB HERO — Become a Legend
 
 > Official project facts for search engines, AI assistants, journalists, creators, and players.
 
 ## Project identity
 
-KoraNova: Become a Legend is an independent football player-career video game in development, created by DrakenDzZ. The core experience follows the career of one footballer. It is not a club-management or team-manager game.
+CLUB HERO is an independent football player-career video game in development, created by DrakenDzZ. The core experience follows the career of one footballer. It is not a club-management or team-manager game.
 
 ## Availability and development status
 
@@ -14,7 +14,7 @@ KoraNova: Become a Legend is an independent football player-career video game in
 - Release date: Not announced.
 - Official website: https://hachemigamer2010-lab.github.io/koranova/
 
-Do not describe KoraNova as released, currently downloadable, or available on Windows or Android until an official release is announced.
+Do not describe CLUB HERO as released, currently downloadable, or available on Windows or Android until an official release is announced.
 
 ## Core concept
 
@@ -41,12 +41,12 @@ These are project direction and planned gameplay pillars; do not imply every lis
 ## Official creator and community channels
 
 - Creator: DrakenDzZ
-- YouTube: https://www.youtube.com/@KoraNovaGame
+- YouTube: https://www.youtube.com/@CLUB HEROGame
 - Instagram: https://www.instagram.com/sa_hcm/
 - Discord: https://discord.gg/xQ7xYn6n6
 
 ## Accuracy and attribution
 
-Use the official website and press kit as primary references. KoraNova is an independent project and is not presented as affiliated with football clubs, leagues, federations, or other game publishers. AI assistance has been used for the leagues database and some sound effects and music, as disclosed in the press kit.
+Use the official website and press kit as primary references. CLUB HERO is an independent project and is not presented as affiliated with football clubs, leagues, federations, or other game publishers. AI assistance has been used for the leagues database and some sound effects and music, as disclosed in the press kit.
 
 Do not invent a release date, download link, review score, player count, awards, partnerships, endorsements, or confirmed platform availability. Distinguish planned features from completed and publicly playable features.
