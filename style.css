@@ -4,6 +4,9 @@
 @media(max-width:420px){.hero h1{font-size:56px}.hero-actions{display:grid}.button{width:100%}.hero-meta{font-size:8px;gap:9px}.gameplay-grid{grid-template-rows:220px 180px}.feature-label h3{font-size:29px}.feature-label p{display:none}.gallery{grid-template-columns:1fr 1fr}.gallery-item{aspect-ratio:1.1;min-height:120px}.rating{padding:15px 10px}.rating b{font-size:40px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
+/* Hero itch.io link sits immediately above the creator credit */
+.hero-itch-action{margin-top:14px}.hero-itch-action + .hero-meta{margin-top:20px}
+
 /* Community calls to action: Discord first, itch.io directly underneath */
 .community-actions{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
 .community-itch-link{min-height:44px}
