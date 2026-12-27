@@ -1,7 +1,8 @@
-# CLUB HERO — Press Kit
+# Club Hero: Rise of Legends — Press Kit
 
-**Official title:** CLUB HERO  
-**Former working title:** KoraNova: Become a Legend — Become a Legend  
+**Official title:** Club Hero: Rise of Legends  
+**In-game identity / logo:** CLUB HERO  
+**Former working title:** KoraNova: Become a Legend  
 **Creator:** DrakenDzZ  
 **Project type:** Independent football / sports game  
 **Core experience:** Footballer career mode, with online multiplayer planned  
@@ -20,7 +21,7 @@
 
 ## 2. Short description
 
-CLUB HERO — Become a Legend is an independent football player-career game in development by DrakenDzZ. The project is built around creating and developing one footballer, then following that player's journey through the world of football. Its focus is the individual player's progress and career rather than club ownership, squad management, or coaching.
+Club Hero: Rise of Legends is an independent football player-career game in development by DrakenDzZ. The project is built around creating and developing one footballer, then following that player's journey through the world of football. Its focus is the individual player's progress and career rather than club ownership, squad management, or coaching.
 
 ## 3. About the project
 
