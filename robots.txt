@@ -4,4 +4,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://hachemigamer2010-lab.github.io/koranova/sitemap.xml
+Sitemap: https://hachemigamer2010-lab.github.io/clubhero/sitemap.xml
