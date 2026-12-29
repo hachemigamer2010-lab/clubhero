@@ -1,0 +1,35 @@
+services:
+  - type: web
+    name: club-hero-koranova-relay
+    runtime: docker
+    plan: starter
+    region: frankfurt
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /ready
+    autoDeploy: false
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MP_PRODUCTION
+        value: 1
+      - key: MP_BIND_HOST
+        value: 0.0.0.0
+      - key: MP_DATA_FILE
+        value: /data/koranova-mp-accounts.json
+      - key: MP_REWARD_SECRET
+        generateValue: true
+      - key: MP_TRUST_PROXY
+        value: 1
+      - key: MP_MAX_CONNECTIONS
+        value: 500
+      - key: MP_MAX_CONNECTIONS_PER_IP
+        value: 12
+      - key: MP_MAX_MESSAGES_PER_10S
+        value: 240
+      - key: MP_MAX_MESSAGE_BYTES
+        value: 1500000
+    disk:
+      name: koranova-mp-data
+      mountPath: /data
+      sizeGB: 1
