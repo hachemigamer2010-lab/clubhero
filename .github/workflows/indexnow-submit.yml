@@ -30,6 +30,25 @@ jobs:
           echo "The GitHub Pages key file did not become available."
           exit 1
 
+      - name: Wait for the latest website version to be published
+        shell: bash
+        run: |
+          HOME_URL="https://hachemigamer2010-lab.github.io/clubhero/"
+          COMPARISON_URL="https://hachemigamer2010-lab.github.io/clubhero/club-legend-alternatives.html"
+          for attempt in {1..24}; do
+            if curl --fail --silent --show-error "$HOME_URL" -o /tmp/clubhero-home.html \
+              && grep -q '<title>CLUB HERO: KORANOVA' /tmp/clubhero-home.html \
+              && grep -q 'FEATURED ON IGAME MAGAZINE' /tmp/clubhero-home.html \
+              && curl --fail --silent --show-error "$COMPARISON_URL" -o /dev/null; then
+              echo "Latest homepage and comparison page are publicly available."
+              exit 0
+            fi
+            echo "Waiting for the current GitHub Pages deployment ($attempt/24)..."
+            sleep 15
+          done
+          echo "The latest homepage or comparison page was not published in time."
+          exit 1
+
       - name: Submit current CLUB HERO URLs to IndexNow
         shell: bash
         run: |
