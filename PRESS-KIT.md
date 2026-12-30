@@ -1,17 +1,18 @@
 # CLUB HERO: KORANOVA — Press Kit
 
 **Official title:** CLUB HERO: KORANOVA  
+**Alternate name:** KoraNova  
 **In-game identity / logo:** CLUB HERO  
 **Former working title:** KoraNova: Become a Legend  
 **Creator:** DrakenDzZ  
 **Project type:** Independent football / sports game  
 **Core experience:** Footballer career mode with multiplayer ready in current builds  
-**Development status:** Available to play through itch.io  
+**Development status:** Publicly playable; development and updates continue  
 **Platforms:** Windows PC and Android  
 **Public playable build:** Available through the official itch.io project page  
 **Release date:** Not announced
 
-> **Press accuracy note:** CLUB HERO: KORANOVA is available to play on Windows PC and Android through its official itch.io page. Multiplayer is ready in the current builds. The game is not currently available on Steam. Use the official itch.io page for current builds and platform details.
+> **Press accuracy note:** CLUB HERO: KORANOVA (also known as KoraNova) is publicly playable on Windows PC and Android through its official itch.io page. Multiplayer is listed on the current itch.io page and is ready in current builds. The game is not currently available on Steam. Development and updates continue; use itch.io for current build and feature details.
 
 ---
 
@@ -25,9 +26,9 @@ CLUB HERO: KORANOVA is an independent football player-career game by ABISHI, cre
 
 ## 3. About the project
 
-CLUB HERO is being developed for players who want to experience football through the eyes of one player. The central idea is to make the footballer's career the heart of the experience: the player's development, performances, opportunities, club journey, and ambitions all matter.
+CLUB HERO is for players who want to experience football through the eyes of one player. The footballer's career is at the heart of the experience: development, performances, opportunities, club journey and ambitions all matter. The game is publicly playable, and development continues.
 
-The project is intended to bring together career progression and football gameplay in one player-focused experience. Its planned career direction includes player development, PlayStyles, performance-based opportunities, manager trust, club moves, competitions, and individual recognition. Multiplayer is ready in the current builds. These are development goals and should not be treated as a claim that every system is already complete or available in a public build.
+The player-focused experience brings together career progression and football gameplay. The official itch.io page lists player development, PlayStyles, manager trust, club moves, competitions, international football, training, awards and career statistics. Multiplayer and offline gameplay are also listed. Features can evolve between builds, so use the itch.io page for the current public feature list.
 
 CLUB HERO is an independent project led by its creator, DrakenDzZ.
 
@@ -46,11 +47,11 @@ These points describe the project's direction. They are not a guarantee that eve
 
 | Item | Current status |
 |---|---|
-| Development | In progress |
+| Development | Publicly playable; updates continue |
 | Windows PC | Available through itch.io |
 | Android | Available through itch.io |
 | Public playable download | Available through itch.io |
-| Review/demo build | Not currently offered publicly |
+| Current public build | Available through the official itch.io page |
 | Multiplayer | Ready in current builds; not currently on Steam |
 | Release date | Not announced |
 | Pricing | Not announced |
@@ -59,7 +60,8 @@ For the latest verified project status, use the official website and itch.io pag
 
 ## 6. Official links
 
-- **Official website:** https://hachemigamer2010-lab.github.io/clubhero/
+- **Official website:** https://hachemigamer2010-lab.github.io/clubhero/  
+- **Club Legend comparison:** https://hachemigamer2010-lab.github.io/clubhero/club-legend-alternatives.html
 - **iGame Magazine feature:** https://igamemag.com/club-hero-koranova/
 - **itch.io project page:** https://abishi.itch.io/become-a-legend
 - **Official trailer:** https://youtu.be/5IScdO3YiSs
@@ -92,9 +94,9 @@ AI assistance was used in specific supporting areas of development: building the
 
 Journalists, creators, and indie-game communities may find these angles useful:
 
-- An independent developer building a footballer-first career game.
+- An independent developer publishing a footballer-first career game for Windows PC and Android.
 - The design challenge of making a football career feel personal rather than turning it into a club-management simulation.
-- Developing a football career experience with Windows and Android as planned platforms.
+- Maintaining and expanding a football player-career game available on Windows PC and Android.
 - Following an in-development project as its gameplay and career systems evolve.
 
 Please distinguish confirmed current features from planned development goals when describing the project.
