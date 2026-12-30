@@ -1,4 +1,4 @@
-name: Submit Club Hero URLs to IndexNow
+name: Submit CLUB HERO URLs to IndexNow
 
 on:
   push:
@@ -30,7 +30,7 @@ jobs:
           echo "The GitHub Pages key file did not become available."
           exit 1
 
-      - name: Submit Club Hero URLs to IndexNow
+      - name: Submit current CLUB HERO URLs to IndexNow
         shell: bash
         run: |
           payload="$(cat <<'JSON'
@@ -40,7 +40,8 @@ jobs:
             "keyLocation": "https://hachemigamer2010-lab.github.io/clubhero/373b639baa494be097a997550d06b58a.txt",
             "urlList": [
               "https://hachemigamer2010-lab.github.io/clubhero/",
-              "https://hachemigamer2010-lab.github.io/clubhero/player-career-mode.html"
+              "https://hachemigamer2010-lab.github.io/clubhero/player-career-mode.html",
+              "https://hachemigamer2010-lab.github.io/clubhero/club-legend-alternatives.html"
             ]
           }
           JSON
