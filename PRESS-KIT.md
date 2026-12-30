@@ -1,17 +1,17 @@
-# Club Hero: Rise of Legends — Press Kit
+# CLUB HERO: KORANOVA — Press Kit
 
-**Official title:** Club Hero: Rise of Legends  
+**Official title:** CLUB HERO: KORANOVA  
 **In-game identity / logo:** CLUB HERO  
 **Former working title:** KoraNova: Become a Legend  
 **Creator:** DrakenDzZ  
 **Project type:** Independent football / sports game  
-**Core experience:** Footballer career mode, with online multiplayer planned  
-**Development status:** In development  
-**Planned platforms:** Windows PC and Android  
-**Public playable build:** Not currently available  
+**Core experience:** Footballer career mode with multiplayer ready in current builds  
+**Development status:** Available to play through itch.io  
+**Platforms:** Windows PC and Android  
+**Public playable build:** Available through the official itch.io project page  
 **Release date:** Not announced
 
-> **Press accuracy note:** CLUB HERO is an in-development project. Windows and Android are planned platforms, not released platforms. Online multiplayer is part of the planned development direction, but its final features and availability are not confirmed. There is currently no approved public playable download and no announced release date. Please do not describe the game as released, available to download, or ready for review.
+> **Press accuracy note:** CLUB HERO: KORANOVA is available to play on Windows PC and Android through its official itch.io page. Multiplayer is ready in the current builds. The game is not currently available on Steam. Use the official itch.io page for current builds and platform details.
 
 ---
 
@@ -21,13 +21,13 @@
 
 ## 2. Short description
 
-Club Hero: Rise of Legends is an independent football player-career game in development by DrakenDzZ. The project is built around creating and developing one footballer, then following that player's journey through the world of football. Its focus is the individual player's progress and career rather than club ownership, squad management, or coaching.
+CLUB HERO: KORANOVA is an independent football player-career game by ABISHI, created by DrakenDzZ. The project is built around creating and developing one footballer, then following that player's journey through the world of football. Its focus is the individual player's progress and career rather than club ownership, squad management, or coaching.
 
 ## 3. About the project
 
 CLUB HERO is being developed for players who want to experience football through the eyes of one player. The central idea is to make the footballer's career the heart of the experience: the player's development, performances, opportunities, club journey, and ambitions all matter.
 
-The project is intended to bring together career progression and football gameplay in one player-focused experience. Its planned career direction includes player development, PlayStyles, performance-based opportunities, manager trust, club moves, competitions, and individual recognition. Online multiplayer is also part of the planned direction; the final online modes and feature set remain in development. These are development goals and should not be treated as a claim that every system is already complete or available in a public build.
+The project is intended to bring together career progression and football gameplay in one player-focused experience. Its planned career direction includes player development, PlayStyles, performance-based opportunities, manager trust, club moves, competitions, and individual recognition. Multiplayer is ready in the current builds. These are development goals and should not be treated as a claim that every system is already complete or available in a public build.
 
 CLUB HERO is an independent project led by its creator, DrakenDzZ.
 
@@ -38,7 +38,7 @@ CLUB HERO is an independent project led by its creator, DrakenDzZ.
 - **Player identity and progression:** Player development and PlayStyles are part of the planned career experience.
 - **A wider football journey:** Clubs, competitions, transfers, manager relationships, and individual awards support the player's career story.
 - **Designed with mobile in mind:** Android is one of the planned platforms, alongside Windows PC.
-- **Online multiplayer planned:** Online play is part of the project direction, with the final modes, scope and availability still to be confirmed.
+- **Multiplayer ready:** Multiplayer is ready in the current builds available through itch.io.
 
 These points describe the project's direction. They are not a guarantee that every listed feature is implemented in the current development build.
 
@@ -47,11 +47,11 @@ These points describe the project's direction. They are not a guarantee that eve
 | Item | Current status |
 |---|---|
 | Development | In progress |
-| Windows PC | Planned |
-| Android | Planned |
-| Public playable download | Not available |
+| Windows PC | Available through itch.io |
+| Android | Available through itch.io |
+| Public playable download | Available through itch.io |
 | Review/demo build | Not currently offered publicly |
-| Online multiplayer | Planned; not currently available publicly; final feature set not confirmed |
+| Multiplayer | Ready in current builds; not currently on Steam |
 | Release date | Not announced |
 | Pricing | Not announced |
 
@@ -60,9 +60,10 @@ For the latest verified project status, use the official website and itch.io pag
 ## 6. Official links
 
 - **Official website:** https://hachemigamer2010-lab.github.io/clubhero/
+- **iGame Magazine feature:** https://igamemag.com/club-hero-koranova/
 - **itch.io project page:** https://abishi.itch.io/become-a-legend
 - **Official trailer:** https://youtu.be/5IScdO3YiSs
-- **YouTube:** https://www.youtube.com/@CLUB HEROGame
+- **YouTube:** https://www.youtube.com/@KoraNovaGame
 - **Instagram:** https://www.instagram.com/sa_hcm/
 - **Discord community:** https://discord.gg/xQ7xYn6n6
 - **Source repository:** https://github.com/hachemigamer2010-lab/clubhero
@@ -77,7 +78,7 @@ For the latest verified project status, use the official website and itch.io pag
 
 The media folder includes supplied captures covering a top-corner goal, free-kick setup, goalkeeper mode, career hub, rookie offers, and club kits, plus social video/cover assets. Files marked `_clean` are designated as the preferred unedited captures; files marked `_edited` are edited variants and should be identified as such when used. Please inspect each asset before publication and do not present edited promotional images as unmodified gameplay.
 
-Please use the official links above when sharing the project. No public playable build is currently available; the official trailer and clearly labelled media are the recommended material for coverage.
+Please use the official links above when sharing the project. A public playable build is available through itch.io for Windows PC and Android. Multiplayer is ready in the current builds; the game is not currently on Steam.
 
 ## 8. Website design and asset policy
 
@@ -100,27 +101,27 @@ Please distinguish confirmed current features from planned development goals whe
 
 ## 11. Creator / project background
 
-CLUB HERO is an independent project created and led by **DrakenDzZ**. The project is currently in development. The creator shares development updates and official project material through the website, YouTube, Instagram, itch.io, and Discord linked above.
+CLUB HERO: KORANOVA is an independent project created and led by **DrakenDzZ**. The game is available through itch.io for Windows PC and Android. The creator shares development updates and official project material through the website, YouTube, Instagram, itch.io, and Discord linked above.
 
 ## 12. Coverage and review guidance
 
-CLUB HERO is not currently available for public download or public review. Please do not request or distribute unofficial builds. If a review build, press preview, interview opportunity, or additional media becomes available, it will be announced through an official project channel.
+CLUB HERO is available through its official itch.io page for Windows PC and Android. Please use that page for current builds and do not distribute unofficial copies.
 
 For now, the official trailer, website, itch.io page, and clearly labelled press media folder are the recommended sources for coverage and updates.
 
 ## 13. Ready-to-use descriptions
 
 **One-line listing**  
-CLUB HERO — Become a Legend is an independent football player-career game in development, focused on the journey and progression of one footballer.
+CLUB HERO: KORANOVA is an independent football player-career game focused on the journey and progression of one footballer.
 
 **Short listing (approximately 50 words)**  
-Create a footballer and follow their journey in CLUB HERO — Become a Legend, an independent football player-career game in development by DrakenDzZ. Focused on the individual player's career rather than club management, CLUB HERO is planned for Windows PC and Android, with online multiplayer also planned. No public playable build or release date has been announced.
+Create a footballer and follow their journey in CLUB HERO: KORANOVA, an independent football player-career game by ABISHI. Focused on the individual player's career rather than club management, the game is available on Windows PC and Android through itch.io, with multiplayer ready in the current builds. It is not currently available on Steam.
 
 **Social post**  
-Meet CLUB HERO — Become a Legend, an independent football player-career game in development by DrakenDzZ. Build one footballer's journey, follow their progress, and chase a place in football history. Follow the project for development updates.  
+Meet CLUB HERO: KORANOVA, an independent football player-career game by ABISHI. Build one footballer's journey, follow their progress, and chase a place in football history. Play on Windows PC and Android through itch.io; multiplayer is ready in the current builds.  
 https://hachemigamer2010-lab.github.io/clubhero/
 
 ---
 
-**Press-kit last updated:** 27 December 2026  
+**Press-kit last updated:** 30 December 2026  
 **Please verify availability and development status through the official links before publishing time-sensitive coverage.**
