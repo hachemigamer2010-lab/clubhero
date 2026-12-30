@@ -20,3 +20,7 @@
 .discord-float:focus-visible{outline:3px solid #fff;outline-offset:5px}
 @media(max-width:600px){.discord-float{right:17px;bottom:17px;width:56px;height:56px}.discord-float svg{width:28px;height:28px}}
 @media(prefers-reduced-motion:reduce){.discord-float{transition:none}}
+
+/* Hero store and editorial links share the outlined CTA treatment. */
+.hero-itch-action{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}.hero-itch-action .button{min-height:44px}.hero-itch-action + .hero-meta{margin-top:22px}
+@media(max-width:760px){.hero-itch-action{display:grid;grid-template-columns:1fr}.hero-itch-action .button{width:100%}}
