@@ -1,8 +1,8 @@
-# KoraNova official website
+# CLUB HERO: KORANOVA official website
 
-Official website: https://hachemigamer2010-lab.github.io/koranova/
+Official website: https://hachemigamer2010-lab.github.io/clubhero/
 
-KoraNova is a football player career game in development. This is a static HTML, CSS and JavaScript site hosted with GitHub Pages.
+CLUB HERO: KORANOVA is an independent football player-career game by ABISHI. This is a static HTML, CSS and JavaScript site hosted with GitHub Pages.
 
 ## Preview locally
 
@@ -13,7 +13,7 @@ Run `python3 -m http.server 8000` from this repository folder, then open http://
 1. Open repository Settings, then Pages.
 2. Choose Deploy from a branch.
 3. Select `main` and `/(root)`, then save.
-4. The site is published at https://hachemigamer2010-lab.github.io/koranova/.
+4. The site is published at https://hachemigamer2010-lab.github.io/clubhero/.
 
 ## Site files
 
@@ -28,21 +28,27 @@ The gallery loads project images from the KoraNova itch.io page. The YouTube tra
 
 ## Project status
 
-KoraNova is in development. There is no announced release date or approved public download. Android and Windows are planned platforms, not confirmed releases.
+CLUB HERO: KORANOVA is available to play on Windows PC and Android through itch.io. Multiplayer is ready in the current builds; the game is not currently available on Steam.
 
 
-## KoraNova — Become a Legend
+## CLUB HERO: KORANOVA
 
-KoraNova — Become a Legend is an independent football player-career game in development by DrakenDzZ. It focuses on following one footballer's career rather than managing a team.
+CLUB HERO: KORANOVA is an independent football player-career game by ABISHI, created by DrakenDzZ. It focuses on following one footballer's career rather than managing a team.
 
-- **Status:** In development; no public playable download or announced release date.
-- **Planned platforms:** Windows and Android (not yet confirmed as released).
+- **Status:** Available to play through itch.io.
+- **Platforms:** Windows PC and Android.
 - **Official trailer:** https://youtu.be/5IScdO3YiSs
-- **Press kit:** https://github.com/hachemigamer2010-lab/koranova/blob/main/PRESS-KIT.md
-- **Media index:** https://github.com/hachemigamer2010-lab/koranova/blob/main/press-kit/media/README.md
-- **Official website:** https://hachemigamer2010-lab.github.io/koranova/
+- **Press kit:** https://github.com/hachemigamer2010-lab/clubhero/blob/main/PRESS-KIT.md
+- **Media index:** https://github.com/hachemigamer2010-lab/clubhero/blob/main/press-kit/media/README.md
+- **Official website:** https://hachemigamer2010-lab.github.io/clubhero/
+- **iGame Magazine feature:** https://igamemag.com/club-hero-koranova/
 - **AI/search reference:** [llms.txt](llms.txt)
 
 Use the press kit and official website for current availability and attribution details.
 
-- **Player-career guide:** https://hachemigamer2010-lab.github.io/koranova/player-career-mode.html
+- **Player-career guide:** https://hachemigamer2010-lab.github.io/clubhero/player-career-mode.html
+
+
+## Featured coverage
+
+- **iGame Magazine — CLUB HERO: KORANOVA Indie Spotlight:** https://igamemag.com/club-hero-koranova/
