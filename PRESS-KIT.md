@@ -7,12 +7,12 @@
 **Creator:** DrakenDzZ  
 **Project type:** Independent football / sports game  
 **Core experience:** Footballer career mode with multiplayer ready in current builds  
-**Development status:** Publicly playable; development and updates continue  
+**Release status:** Released — publicly playable builds available now; development updates continue  
 **Platforms:** Windows PC and Android  
-**Public playable build:** Available through the official itch.io project page  
+**Public playable builds:** Windows PC and Android downloads available now through the official itch.io page  
 **Release date:** Not announced
 
-> **Press accuracy note:** CLUB HERO: KORANOVA (also known as KoraNova) is publicly playable on Windows PC and Android through its official itch.io page. Multiplayer is listed on the current itch.io page and is ready in current builds. The game is not currently available on Steam. Development and updates continue; use itch.io for current build and feature details.
+> **Press accuracy note:** CLUB HERO: KORANOVA (also known as KoraNova) is released and playable now on Windows PC and Android through its official itch.io page. The playable game includes player career progression, clubs, contracts, transfers, leagues and cups, national-team opportunities, six player ratings, 39 PlayStyles, training and defensive challenges, manager trust and selection, player cards, awards, career history, offline gameplay and multiplayer features in current builds. The game is not currently available on Steam. Updates continue; itch.io is the source for the latest downloadable builds.
 
 ---
 
@@ -28,7 +28,7 @@ CLUB HERO: KORANOVA is an independent football player-career game by ABISHI, cre
 
 CLUB HERO is for players who want to experience football through the eyes of one player. The footballer's career is at the heart of the experience: development, performances, opportunities, club journey and ambitions all matter. The game is publicly playable, and development continues.
 
-The player-focused experience brings together career progression and football gameplay. The official itch.io page lists player development, PlayStyles, manager trust, club moves, competitions, international football, training, awards and career statistics. Multiplayer and offline gameplay are also listed. Features can evolve between builds, so use the itch.io page for the current public feature list.
+The player-focused experience brings together career progression and football gameplay. The playable game includes player development, 39 PlayStyles, manager trust and squad selection, clubs, contracts and transfers, leagues and cups, national-team opportunities, training and defensive challenges, six core ratings, player cards, awards and career statistics. Offline gameplay and multiplayer features are included in current builds.
 
 CLUB HERO is an independent project led by its creator, DrakenDzZ.
 
@@ -41,18 +41,18 @@ CLUB HERO is an independent project led by its creator, DrakenDzZ.
 - **Designed with mobile in mind:** Android is one of the planned platforms, alongside Windows PC.
 - **Multiplayer ready:** Multiplayer is ready in the current builds available through itch.io.
 
-These points describe the project's direction. They are not a guarantee that every listed feature is implemented in the current development build.
+These bullets describe features included in the publicly playable game. For the latest build-specific changes and multiplayer connection details, use the official itch.io page.
 
 ## 5. Current availability and platforms
 
 | Item | Current status |
 |---|---|
-| Development | Publicly playable; updates continue |
+| Release status | Released; playable builds available now; updates continue |
 | Windows PC | Available through itch.io |
 | Android | Available through itch.io |
-| Public playable download | Available through itch.io |
+| Public playable downloads | Windows PC and Android builds available now through itch.io |
 | Current public build | Available through the official itch.io page |
-| Multiplayer | Ready in current builds; not currently on Steam |
+| Multiplayer | Features included in current builds; check itch.io for exact modes and connection requirements |
 | Release date | Not announced |
 | Pricing | Not announced |
 
@@ -99,7 +99,7 @@ Journalists, creators, and indie-game communities may find these angles useful:
 - Maintaining and expanding a football player-career game available on Windows PC and Android.
 - Following an in-development project as its gameplay and career systems evolve.
 
-Please distinguish confirmed current features from planned development goals when describing the project.
+Please distinguish the features listed above from future updates. Do not claim Steam availability, public matchmaking or always-on internet servers unless separately confirmed.
 
 ## 11. Creator / project background
 
@@ -125,5 +125,5 @@ https://hachemigamer2010-lab.github.io/clubhero/
 
 ---
 
-**Press-kit last updated:** 30 December 2026  
+**Press-kit last updated:** 31 December 2026  
 **Please verify availability and development status through the official links before publishing time-sensitive coverage.**
